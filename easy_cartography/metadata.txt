@@ -1,0 +1,18 @@
+[general]
+name=Easy Cartography
+qgisMinimumVersion=4.0
+supportsQt6=True
+description=Crea cartografías completas arrastrando un área en el mapa, sin pasar por el administrador de composiciones.
+about=Arrastra un rectángulo sobre el mapa, elige estilo, tamaño de hoja y plantilla, y Easy Cartography genera automáticamente una composición de impresión con título, mapa, leyenda, barra de escala, norte, cuadrícula, mapa de ubicación y cuadro de información. La composición queda guardada en el administrador de composiciones del proyecto para editarla o exportarla después.
+version=0.4.0
+author=Nicolás Parra Fiedler
+email=
+tracker=https://github.com/nicoparrafiedler-afk/EasyCartography/issues
+repository=https://github.com/nicoparrafiedler-afk/EasyCartography
+homepage=https://github.com/nicoparrafiedler-afk/EasyCartography
+category=Plugins
+icon=icon.svg
+tags=cartografia,composicion,layout,mapas,print layout,automatizacion
+experimental=True
+deprecated=False
+changelog=0.4.0 - Interfaz primero (área desde el diálogo), vista real, selección de capas para mapa y leyenda, coordenadas en la miniatura. 0.3.0 - Vista previa interactiva con arrastre, imanes y autoajuste; guardar plantilla. 0.2.0 - Vista previa, leyenda inteligente, exportación, plantillas/estilos JSON, logo, modo lote, CRS de Chile. 0.1.0 - Primera versión: selección de área, 3 plantillas, 4 estilos, tamaños A0-A5/Carta/Oficio.
